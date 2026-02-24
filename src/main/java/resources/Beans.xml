@@ -1,0 +1,58 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="deviceRepository" class="repository.DeviceRepository"/>
+    <bean id="measurementRepository" class="repository.MeasurementRepository"/>
+
+    <bean id="deviceService" class="service.DeviceService">
+        <constructor-arg ref="deviceRepository"/>
+    </bean>
+
+    <bean id="measurementService" class="service.MeasurementService">
+        <constructor-arg ref="measurementRepository"/>
+        <constructor-arg ref="deviceRepository"/>
+    </bean>
+
+</beans>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
